@@ -28,11 +28,6 @@ import {
 }
 
 import {
-  to = cloudflare_dns_record.traefik["linkding"]
-  id = "24c6e9ce34c46bf8ce6a18d06667afe1/46df97e16f6c8e671b6b42433da3f20f" # linkding.milanoid.net
-}
-
-import {
   to = cloudflare_dns_record.traefik["pihole"]
   id = "24c6e9ce34c46bf8ce6a18d06667afe1/359e787c94dcb418f0ffe685a9fa003b" # pihole.milanoid.net
 }
@@ -63,11 +58,6 @@ import {
 }
 
 import {
-  to = cloudflare_dns_record.tunnel["audiobooks"]
-  id = "24c6e9ce34c46bf8ce6a18d06667afe1/4116c859de99596e113f8a3417951ddb" # audiobooks.milanoid.net
-}
-
-import {
   to = cloudflare_dns_record.tunnel["headlamp"]
   id = "24c6e9ce34c46bf8ce6a18d06667afe1/664f5e7aa585ed2c171d0e5b55ab5beb" # headlamp.milanoid.net
 }
@@ -80,11 +70,6 @@ import {
 import {
   to = cloudflare_dns_record.tunnel["jf"]
   id = "24c6e9ce34c46bf8ce6a18d06667afe1/cbbc92c2531921be0b31a55a9c5e7ad2" # jf.milanoid.net
-}
-
-import {
-  to = cloudflare_dns_record.tunnel["lkd"]
-  id = "24c6e9ce34c46bf8ce6a18d06667afe1/1fe4e4c45d9e337f9fb68348a4542dfd" # lkd.milanoid.net
 }
 
 import {
