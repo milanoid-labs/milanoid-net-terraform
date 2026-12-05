@@ -30,7 +30,6 @@ locals {
     "grafana"         = { ip = local.traefik_ip_hpmini01, comment = "Internal IP of the Ingress service (Traefik) for Graphana." }
     "homarr"          = { ip = local.traefik_ip_hpmini02, comment = "Homarr" }
     "home-dashboard"  = { ip = local.traefik_ip_hpmini01, comment = "k3s Traefik ingress (homelab-cluster: apps/argocd/home-dashboard)" }
-    "linkding"        = { ip = local.traefik_ip_hpmini01, comment = "Internal IP of the Ingress service (Traefik)." }
     "pihole"          = { ip = local.traefik_ip_hpmini02, comment = null }
     "prometheus"      = { ip = local.traefik_ip_hpmini01, comment = "Prometheus via Traefik ingress" }
     "prowlarr"        = { ip = local.traefik_ip_hpmini01, comment = null }
@@ -64,11 +63,9 @@ locals {
   # subdomain => cloudflared tunnel UUID + Cloudflare record comment
   tunnel_records = {
     "argocd-badge" = { tunnel_id = "7dbe9987-fbda-4d0f-99c2-026ade7dda10", comment = null }
-    "audiobooks"   = { tunnel_id = "89bd5528-bdf9-486a-99ca-6680e5f6d9ec", comment = "tunnel for audiobokshelf" }
     "headlamp"     = { tunnel_id = "ee6aeecb-8525-46af-885f-93bbf970e059", comment = null }
     "jenkins"      = { tunnel_id = "f5444cf3-c744-4c1c-821c-0d42cadd622e", comment = null }
     "jf"           = { tunnel_id = "98d4f567-4e8a-4a7d-a415-4a75e0b4889f", comment = null }
-    "lkd"          = { tunnel_id = "cf838265-1863-4c1b-a710-f8bb9fbf038b", comment = "This is a DNS record required for Cloudflare Tunnel (cloudflared running in my Kubernetes HomeLab)" }
     "web"          = { tunnel_id = "1adb981b-fce3-4a1c-bdf5-8466327ceac3", comment = "tunnel for webhosting" }
   }
 }
