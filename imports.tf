@@ -58,11 +58,6 @@ import {
 }
 
 import {
-  to = cloudflare_dns_record.tunnel["headlamp"]
-  id = "24c6e9ce34c46bf8ce6a18d06667afe1/664f5e7aa585ed2c171d0e5b55ab5beb" # headlamp.milanoid.net
-}
-
-import {
   to = cloudflare_dns_record.tunnel["jenkins"]
   id = "24c6e9ce34c46bf8ce6a18d06667afe1/6dcfa482857ac2402c40b8976ef6922d" # jenkins.milanoid.net
 }
