@@ -53,11 +53,6 @@ import {
 }
 
 import {
-  to = cloudflare_dns_record.tunnel["argocd-badge"]
-  id = "24c6e9ce34c46bf8ce6a18d06667afe1/d46861587b09f60aa9bfc71d20ee4ab7" # argocd-badge.milanoid.net
-}
-
-import {
   to = cloudflare_dns_record.tunnel["jenkins"]
   id = "24c6e9ce34c46bf8ce6a18d06667afe1/6dcfa482857ac2402c40b8976ef6922d" # jenkins.milanoid.net
 }
