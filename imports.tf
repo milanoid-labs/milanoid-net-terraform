@@ -53,11 +53,6 @@ import {
 }
 
 import {
-  to = cloudflare_dns_record.tunnel["jenkins"]
-  id = "24c6e9ce34c46bf8ce6a18d06667afe1/6dcfa482857ac2402c40b8976ef6922d" # jenkins.milanoid.net
-}
-
-import {
   to = cloudflare_dns_record.tunnel["jf"]
   id = "24c6e9ce34c46bf8ce6a18d06667afe1/cbbc92c2531921be0b31a55a9c5e7ad2" # jf.milanoid.net
 }
