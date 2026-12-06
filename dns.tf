@@ -62,10 +62,9 @@ resource "cloudflare_dns_record" "traefik" {
 locals {
   # subdomain => cloudflared tunnel UUID + Cloudflare record comment
   tunnel_records = {
-    "argocd-badge" = { tunnel_id = "7dbe9987-fbda-4d0f-99c2-026ade7dda10", comment = null }
-    "jenkins"      = { tunnel_id = "f5444cf3-c744-4c1c-821c-0d42cadd622e", comment = null }
-    "jf"           = { tunnel_id = "98d4f567-4e8a-4a7d-a415-4a75e0b4889f", comment = null }
-    "web"          = { tunnel_id = "1adb981b-fce3-4a1c-bdf5-8466327ceac3", comment = "tunnel for webhosting" }
+    "jenkins" = { tunnel_id = "f5444cf3-c744-4c1c-821c-0d42cadd622e", comment = null }
+    "jf"      = { tunnel_id = "98d4f567-4e8a-4a7d-a415-4a75e0b4889f", comment = null }
+    "web"     = { tunnel_id = "1adb981b-fce3-4a1c-bdf5-8466327ceac3", comment = "tunnel for webhosting" }
   }
 }
 
