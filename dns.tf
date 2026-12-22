@@ -30,6 +30,7 @@ locals {
     "grafana"         = { ip = local.traefik_ip_hpmini01, comment = "Internal IP of the Ingress service (Traefik) for Graphana." }
     "homarr"          = { ip = local.traefik_ip_hpmini02, comment = "Homarr" }
     "home-dashboard"  = { ip = local.traefik_ip_hpmini01, comment = "k3s Traefik ingress (homelab-cluster: apps/argocd/home-dashboard)" }
+    "llama32-3b-llm"  = { ip = local.traefik_ip_hpmini01, comment = "KServe InferenceService llama32-3b, LAN/VPN only (homelab-cluster: apps/base/llm)" }
     "pihole"          = { ip = local.traefik_ip_hpmini02, comment = null }
     "prometheus"      = { ip = local.traefik_ip_hpmini01, comment = "Prometheus via Traefik ingress" }
     "prowlarr"        = { ip = local.traefik_ip_hpmini01, comment = null }
