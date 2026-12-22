@@ -26,6 +26,7 @@ locals {
     "argo"            = { ip = local.traefik_ip_hpmini01, comment = "Argo Workflows" }
     "argocd"          = { ip = local.traefik_ip_hpmini01, comment = null }
     "bazarr"          = { ip = local.traefik_ip_hpmini01, comment = null }
+    "chat"            = { ip = local.traefik_ip_hpmini01, comment = "Open WebUI, chat UI for the KServe models, LAN/VPN only (homelab-cluster: apps/base/open-webui)" }
     "dependencytrack" = { ip = local.traefik_ip_hpmini01, comment = "DependencyTrack via Traefik ingress (homelab-cluster: apps/base/dependencytrack)" }
     "grafana"         = { ip = local.traefik_ip_hpmini01, comment = "Internal IP of the Ingress service (Traefik) for Graphana." }
     "homarr"          = { ip = local.traefik_ip_hpmini02, comment = "Homarr" }
