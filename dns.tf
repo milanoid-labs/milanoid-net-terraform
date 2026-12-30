@@ -88,13 +88,15 @@ resource "cloudflare_dns_record" "tunnel" {
 locals {
   # subdomain => address + Cloudflare record comment
   host_records = {
-    "*.mercury"   = { ip = "4.208.18.120", comment = "Kubecraft (Kubernetes in the Cloud)" }
-    "capa-argo"   = { ip = "127.0.0.1", comment = null }
-    "capa-argocd" = { ip = "127.0.0.1", comment = null }
-    "jellyfin"    = { ip = "192.168.1.201", comment = null }
-    "nas"         = { ip = "192.168.1.36", comment = "Synology NAS" }
-    "nexus"       = { ip = "192.168.1.204", comment = "Nexus running in LXC@proxmox" }
-    "sonar"       = { ip = "192.168.1.203", comment = "sonar running as LXC on Proxmox" }
+    "*.mercury"           = { ip = "4.208.18.120", comment = "Kubecraft (Kubernetes in the Cloud)" }
+    "capa-argo"           = { ip = "127.0.0.1", comment = null }
+    "capa-argocd"         = { ip = "127.0.0.1", comment = null }
+    "jellyfin"            = { ip = "192.168.1.201", comment = null }
+    "nas"                 = { ip = "192.168.1.36", comment = "Synology NAS" }
+    "nexus"               = { ip = "192.168.1.204", comment = "Nexus running in LXC@proxmox" }
+    "sonar"               = { ip = "192.168.1.203", comment = "sonar running as LXC on Proxmox" }
+    "hpmini03"            = { ip = "10.160.0.1", comment = "Proxmox host, private VM bridge (via Tailscale)" }
+    "praetorium.hpmini03" = { ip = "10.160.0.240", comment = "Rancher VM on hpmini03 (via Tailscale)" }
   }
 }
 
